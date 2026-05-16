@@ -1,0 +1,81 @@
+body{
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(135deg, #020024, #090979, #00ffcc);
+    font-family: Arial;
+}
+.calculadora-grilla{
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    min-height: 100vh;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: minmax(120px, auto) repeat(5, 100px);
+    gap: 10px;
+}
+.calculadora-grilla>button{
+    cursor: pointer;
+    font-size: 2rem;
+    border: 1px solid #39ff14;
+    outline: none;
+    background-color: rgb();
+    border-radius: 30px;
+}
+.output{
+    grid-column: 1 / -1;
+    background-color: #39ff14;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    padding: 10px;
+    word-wrap: break-word;
+    word-break: break-all;
+    border-radius: 50px;
+}
+.output .display{
+    color: white;
+    font-size: 2rem;
+    text-align: right;
+    border-radius: 10px;
+}
+.calculadora-grilla > button:hover{
+    background-color: rgb(#00FF9D);
+}
+.historial{ 
+    text-decoration-color: #00FF9D;
+}
+#historial{
+    grid-column: 5 / 6;
+    grid-row: 1 / span 6;
+    background: #39ff14;
+    color: black;
+    padding: 10px;
+    border-radius: 15px;
+    overflow-y: auto;
+    font-size: 14px;
+}
+button[name="data-number"]{
+    background: white;
+    color: black;
+}
+button[name="data-opera"]{
+    background: #39ff14;
+    color: black;
+    font-weight:bold;
+}
+button[name="data-igual"]{
+    background: #39ff14;
+    font-weight: bold;
+}
+#raiz, #potencia, #signo{
+    background: #39ff14;
+}
+button{
+    transition: 0.3s;
+}
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #39ff14;
+    background: #39ff14;
+    color: black;
+}
